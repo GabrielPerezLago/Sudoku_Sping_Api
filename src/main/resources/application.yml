@@ -1,0 +1,7 @@
+spring:
+  mongodb:
+    host: localhost
+    port: 27017
+    database: sudoku
+    username: admin
+    password: admin@22
